@@ -1,0 +1,14 @@
+.country-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.visited-text {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
